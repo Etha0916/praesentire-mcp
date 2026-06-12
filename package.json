@@ -13,7 +13,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "tsc && chmod +x dist/index.js || true",
+    "build": "tsc",
     "dev": "tsc --watch",
     "prepublishOnly": "npm run build"
   },
